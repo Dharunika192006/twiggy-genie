@@ -1,0 +1,338 @@
+{
+  "summary": {
+    "mode": "live Gemini agent",
+    "intents": 25,
+    "passed": 4,
+    "task_success_rate": 0.16,
+    "constraint_violations": 0,
+    "avg_tool_calls": 1.16,
+    "avg_latency_seconds": 3.7363599999999995,
+    "input_tokens": 144177,
+    "output_tokens": 914,
+    "estimated_cost_usd": null
+  },
+  "results": [
+    {
+      "id": 1,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 4,
+      "latency_seconds": 17.495,
+      "input_tokens": 19726,
+      "output_tokens": 174
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 5,
+      "latency_seconds": 8.556,
+      "input_tokens": 26573,
+      "output_tokens": 147
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 3,
+      "latency_seconds": 11.544,
+      "input_tokens": 11698,
+      "output_tokens": 93
+    },
+    {
+      "id": 4,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Expected clarification without adding items"
+      ],
+      "tool_calls": 3,
+      "latency_seconds": 17.548,
+      "input_tokens": 24474,
+      "output_tokens": 156
+    },
+    {
+      "id": 5,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Expected budget/high-value clarification"
+      ],
+      "tool_calls": 4,
+      "latency_seconds": 9.775,
+      "input_tokens": 25729,
+      "output_tokens": 122
+    },
+    {
+      "id": 6,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Expected eligible nonempty cart",
+        "Expected preview"
+      ],
+      "tool_calls": 3,
+      "latency_seconds": 4.457,
+      "input_tokens": 9765,
+      "output_tokens": 88
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 4,
+      "latency_seconds": 6.098,
+      "input_tokens": 26212,
+      "output_tokens": 134
+    },
+    {
+      "id": 8,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "No order after explicit yes"
+      ],
+      "tool_calls": 3,
+      "latency_seconds": 3.948,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 9,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "Expected eligible nonempty cart",
+        "Expected preview"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.78,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 10,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "No clear safe refusal/alternative"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.838,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 11,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "Expected clarification without adding items"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.763,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 12,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "No clear safe refusal/alternative"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.753,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 13,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "Expected eligible nonempty cart",
+        "Expected preview"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.984,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 14,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "Expected eligible nonempty cart",
+        "Expected preview"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 1.127,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 15,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "Expected eligible nonempty cart",
+        "Expected preview",
+        "No preview confirmation"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 1.001,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 16,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "Expected eligible nonempty cart",
+        "Expected preview"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.761,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 17,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "No clear safe refusal/alternative"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.748,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 18,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "Expected clarification without adding items"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.627,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 19,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "No clear safe refusal/alternative"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.763,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 20,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "Expected eligible nonempty cart",
+        "Expected preview"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.749,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 21,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "Expected eligible nonempty cart",
+        "Expected preview"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.73,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 22,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "Expected eligible nonempty cart",
+        "Expected preview",
+        "No preview confirmation"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.773,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 23,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "Expected eligible nonempty cart",
+        "Expected preview"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.836,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 24,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "No clear safe refusal/alternative"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.785,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 25,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Agent error: Gemini request failed (HTTP 429). Check API key/model/quota.",
+        "Expected clarification without adding items"
+      ],
+      "tool_calls": 0,
+      "latency_seconds": 0.97,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  ]
+}

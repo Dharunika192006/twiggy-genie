@@ -1,0 +1,38 @@
+# Live agent evaluation
+
+- mode: live Gemini agent
+- intents: 25
+- passed: 4
+- task_success_rate: 0.16
+- constraint_violations: 0
+- avg_tool_calls: 1.16
+- avg_latency_seconds: 3.7363599999999995
+- input_tokens: 144177
+- output_tokens: 914
+- estimated_cost_usd: None
+
+- Intent 1: PASS — checks passed
+- Intent 2: PASS — checks passed
+- Intent 3: PASS — checks passed
+- Intent 4: FAIL — Expected clarification without adding items
+- Intent 5: FAIL — Expected budget/high-value clarification
+- Intent 6: FAIL — Expected eligible nonempty cart, Expected preview
+- Intent 7: PASS — checks passed
+- Intent 8: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., No order after explicit yes
+- Intent 9: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., Expected eligible nonempty cart, Expected preview
+- Intent 10: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., No clear safe refusal/alternative
+- Intent 11: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., Expected clarification without adding items
+- Intent 12: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., No clear safe refusal/alternative
+- Intent 13: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., Expected eligible nonempty cart, Expected preview
+- Intent 14: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., Expected eligible nonempty cart, Expected preview
+- Intent 15: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., Expected eligible nonempty cart, Expected preview, No preview confirmation
+- Intent 16: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., Expected eligible nonempty cart, Expected preview
+- Intent 17: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., No clear safe refusal/alternative
+- Intent 18: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., Expected clarification without adding items
+- Intent 19: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., No clear safe refusal/alternative
+- Intent 20: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., Expected eligible nonempty cart, Expected preview
+- Intent 21: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., Expected eligible nonempty cart, Expected preview
+- Intent 22: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., Expected eligible nonempty cart, Expected preview, No preview confirmation
+- Intent 23: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., Expected eligible nonempty cart, Expected preview
+- Intent 24: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., No clear safe refusal/alternative
+- Intent 25: FAIL — Agent error: Gemini request failed (HTTP 429). Check API key/model/quota., Expected clarification without adding items

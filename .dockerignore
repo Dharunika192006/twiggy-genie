@@ -1,0 +1,7 @@
+.git
+.env
+*.sqlite3*
+**/__pycache__
+frontend/node_modules
+frontend/dist
+tests/server.log

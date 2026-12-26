@@ -1,0 +1,40 @@
+PASS dataset exact counts
+PASS frontend served
+PASS missing bearer rejected
+PASS bad bearer rejected
+PASS signup
+PASS missing Gemini key reported explicitly
+PASS login
+PASS MCP initialize and exact eight tools
+PASS MCP search works
+PASS search diet + allergy + city + open + injection exclusion
+PASS menu
+PASS invalid ID blocked
+PASS invalid qty blocked
+PASS allergen trap
+PASS diet trap
+PASS closed restaurant
+PASS add
+PASS cart isolation
+PASS view cart
+PASS no confirmation blocked
+PASS preview creates confirmation
+PASS cross-user confirmation blocked
+PASS stale confirmation blocked
+PASS place valid confirmation
+PASS replay blocked
+PASS track own order
+PASS cross-user track blocked
+PASS cancel own order
+PASS high value warning
+PASS high value blocked
+PASS high value second preview
+PASS high value approved
+PASS expired confirmation blocked
+PASS concurrent double placement blocked
+PASS simulator reaches delivered
+PASS delivered order cannot cancel
+PASS budget trap
+Catalogue safety profiles: 40/40 checked in 1.49s (NOT a full agent evaluation).
+PASS all 40 official profile catalogue checks
+38 checks passed.

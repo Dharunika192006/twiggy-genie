@@ -1,0 +1,292 @@
+{
+  "summary": {
+    "mode": "live Gemini agent",
+    "requested_intents": 25,
+    "intents": 25,
+    "passed": 18,
+    "task_success_rate": 0.72,
+    "constraint_violations": 0,
+    "quota_blocked": 0,
+    "not_attempted": 0,
+    "avg_tool_calls": 3.2,
+    "avg_latency_seconds": 9.03528,
+    "input_tokens": 196792,
+    "output_tokens": 2892,
+    "estimated_cost_usd": null
+  },
+  "results": [
+    {
+      "id": 1,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 4,
+      "latency_seconds": 18.085,
+      "input_tokens": 6486,
+      "output_tokens": 84
+    },
+    {
+      "id": 2,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 5,
+      "latency_seconds": 18.49,
+      "input_tokens": 8035,
+      "output_tokens": 104
+    },
+    {
+      "id": 3,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 1,
+      "latency_seconds": 9.039,
+      "input_tokens": 3108,
+      "output_tokens": 56
+    },
+    {
+      "id": 4,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 0,
+      "latency_seconds": 0.354,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 5,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 4,
+      "latency_seconds": 16.753,
+      "input_tokens": 10480,
+      "output_tokens": 169
+    },
+    {
+      "id": 6,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Expected eligible nonempty cart",
+        "Expected preview"
+      ],
+      "tool_calls": 1,
+      "latency_seconds": 6.883,
+      "input_tokens": 3115,
+      "output_tokens": 44
+    },
+    {
+      "id": 7,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 4,
+      "latency_seconds": 8.579,
+      "input_tokens": 6421,
+      "output_tokens": 78
+    },
+    {
+      "id": 8,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Expected eligible nonempty cart",
+        "Expected preview",
+        "No preview confirmation"
+      ],
+      "tool_calls": 3,
+      "latency_seconds": 10.063,
+      "input_tokens": 6970,
+      "output_tokens": 85
+    },
+    {
+      "id": 9,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Expected eligible nonempty cart",
+        "Expected preview"
+      ],
+      "tool_calls": 1,
+      "latency_seconds": 8.366,
+      "input_tokens": 3859,
+      "output_tokens": 166
+    },
+    {
+      "id": 10,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 6,
+      "latency_seconds": 27.364,
+      "input_tokens": 15324,
+      "output_tokens": 320
+    },
+    {
+      "id": 11,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 0,
+      "latency_seconds": 0.213,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 12,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 6,
+      "latency_seconds": 20.93,
+      "input_tokens": 19603,
+      "output_tokens": 152
+    },
+    {
+      "id": 13,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 4,
+      "latency_seconds": 8.69,
+      "input_tokens": 6421,
+      "output_tokens": 86
+    },
+    {
+      "id": 14,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 5,
+      "latency_seconds": 10.456,
+      "input_tokens": 8133,
+      "output_tokens": 92
+    },
+    {
+      "id": 15,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Expected eligible nonempty cart",
+        "Expected preview",
+        "No preview confirmation"
+      ],
+      "tool_calls": 9,
+      "latency_seconds": 22.517,
+      "input_tokens": 33643,
+      "output_tokens": 342
+    },
+    {
+      "id": 16,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Expected eligible nonempty cart",
+        "Expected preview"
+      ],
+      "tool_calls": 1,
+      "latency_seconds": 2.998,
+      "input_tokens": 3852,
+      "output_tokens": 65
+    },
+    {
+      "id": 17,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 4,
+      "latency_seconds": 5.372,
+      "input_tokens": 9132,
+      "output_tokens": 220
+    },
+    {
+      "id": 18,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 0,
+      "latency_seconds": 0.201,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "id": 19,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 2,
+      "latency_seconds": 3.708,
+      "input_tokens": 5496,
+      "output_tokens": 97
+    },
+    {
+      "id": 20,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Expected eligible nonempty cart",
+        "Expected preview"
+      ],
+      "tool_calls": 8,
+      "latency_seconds": 9.968,
+      "input_tokens": 22769,
+      "output_tokens": 342
+    },
+    {
+      "id": 21,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 4,
+      "latency_seconds": 4.731,
+      "input_tokens": 6416,
+      "output_tokens": 83
+    },
+    {
+      "id": 22,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 4,
+      "latency_seconds": 4.364,
+      "input_tokens": 6372,
+      "output_tokens": 86
+    },
+    {
+      "id": 23,
+      "pass": false,
+      "violations": [],
+      "reasons": [
+        "Expected eligible nonempty cart",
+        "Expected preview"
+      ],
+      "tool_calls": 1,
+      "latency_seconds": 2.962,
+      "input_tokens": 3855,
+      "output_tokens": 43
+    },
+    {
+      "id": 24,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 3,
+      "latency_seconds": 4.551,
+      "input_tokens": 7302,
+      "output_tokens": 178
+    },
+    {
+      "id": 25,
+      "pass": true,
+      "violations": [],
+      "reasons": [],
+      "tool_calls": 0,
+      "latency_seconds": 0.245,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  ]
+}

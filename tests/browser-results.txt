@@ -1,0 +1,1 @@
+BLOCKED: Playwright could not launch /usr/bin/chromium because /usr/lib/chromium/chromium is missing. No UI interaction test was executed. React production build and HTTP delivery passed.

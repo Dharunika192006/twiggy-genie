@@ -1,0 +1,566 @@
+C:\Users\Dharunika\Downloads\Twiggy_Genie_Source\.venv\Lib\site-packages\pydantic_settings\sources\utils.py:51: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(  # noqa: B028  (called from many sources at differing depths, so no stacklevel is correct)
+INFO:     Started server process [836]
+INFO:     Waiting for application startup.
+StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51264 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51264 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51264 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51264 - "POST /mcp HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:51264 - "POST /mcp HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51264 - "POST /api/signup HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51264 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51267 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+HTTP Request: POST http://127.0.0.1:8765/mcp "HTTP/1.1 200 OK"
+Negotiated protocol version: 2025-11-25
+INFO:     127.0.0.1:51264 - "POST /api/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64599 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64599 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "GET /api/cart HTTP/1.1" 200 OK
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/orders HTTP/1.1" 400 Bad Request
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "GET /api/orders/TG-535987EE8C99 HTTP/1.1" 400 Bad Request
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/orders HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64601 - "POST /api/orders HTTP/1.1" 400 Bad Request
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64600 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64602 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64602 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64603 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64603 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64606 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64606 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64607 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64607 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64608 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64608 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64609 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64609 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64610 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64610 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64611 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64611 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64612 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64612 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64613 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64613 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64614 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64614 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64615 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64615 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64616 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64616 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64617 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64617 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64618 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64618 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64619 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64619 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64620 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64620 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64621 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64621 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64622 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64622 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64623 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64623 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64624 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64624 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64625 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64625 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64626 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64626 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64627 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64627 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64628 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64628 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64629 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64629 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64630 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64630 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64631 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64631 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64632 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64632 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64633 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64633 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64634 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64634 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64635 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64635 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64636 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64636 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64637 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64637 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64638 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64638 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64639 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64639 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64640 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64640 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64641 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64641 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64642 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64642 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64643 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64643 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64644 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64644 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64645 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64645 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64646 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64646 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64647 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64647 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64648 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64648 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64649 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64649 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64650 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64650 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64651 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64651 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64652 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64652 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64653 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64653 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64654 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64654 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64655 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64655 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64656 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64656 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64657 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64657 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64658 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64658 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64659 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64659 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64660 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64660 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64661 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64661 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64662 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64662 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64663 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64663 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64664 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64664 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64665 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64665 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64666 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64666 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64667 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64667 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64668 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64668 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64669 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64669 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64670 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64670 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64671 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64671 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64672 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64672 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64673 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64673 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64674 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64674 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64675 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64675 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64676 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64676 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64677 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64677 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64678 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64678 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64679 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64679 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64680 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64680 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64681 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64681 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:51264 - "POST /api/eval/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64682 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+INFO:     127.0.0.1:64682 - "POST /mcp HTTP/1.1" 202 Accepted
+Terminating session: None
+Processing request of type CallToolRequest
+INFO:     127.0.0.1:64683 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None
+Processing request of type ListToolsRequest
+INFO:     127.0.0.1:64683 - "POST /mcp HTTP/1.1" 200 OK
+Terminating session: None

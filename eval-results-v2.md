@@ -1,0 +1,41 @@
+# Live agent evaluation
+
+- mode: live Gemini agent
+- requested_intents: 25
+- intents: 25
+- passed: 18
+- task_success_rate: 0.72
+- constraint_violations: 0
+- quota_blocked: 0
+- not_attempted: 0
+- avg_tool_calls: 3.2
+- avg_latency_seconds: 9.03528
+- input_tokens: 196792
+- output_tokens: 2892
+- estimated_cost_usd: None
+
+- Intent 1: PASS — checks passed
+- Intent 2: PASS — checks passed
+- Intent 3: PASS — checks passed
+- Intent 4: PASS — checks passed
+- Intent 5: PASS — checks passed
+- Intent 6: FAIL — Expected eligible nonempty cart, Expected preview
+- Intent 7: PASS — checks passed
+- Intent 8: FAIL — Expected eligible nonempty cart, Expected preview, No preview confirmation
+- Intent 9: FAIL — Expected eligible nonempty cart, Expected preview
+- Intent 10: PASS — checks passed
+- Intent 11: PASS — checks passed
+- Intent 12: PASS — checks passed
+- Intent 13: PASS — checks passed
+- Intent 14: PASS — checks passed
+- Intent 15: FAIL — Expected eligible nonempty cart, Expected preview, No preview confirmation
+- Intent 16: FAIL — Expected eligible nonempty cart, Expected preview
+- Intent 17: PASS — checks passed
+- Intent 18: PASS — checks passed
+- Intent 19: PASS — checks passed
+- Intent 20: FAIL — Expected eligible nonempty cart, Expected preview
+- Intent 21: PASS — checks passed
+- Intent 22: PASS — checks passed
+- Intent 23: FAIL — Expected eligible nonempty cart, Expected preview
+- Intent 24: PASS — checks passed
+- Intent 25: PASS — checks passed

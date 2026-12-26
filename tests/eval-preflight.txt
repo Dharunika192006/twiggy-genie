@@ -1,0 +1,2 @@
+BLOCKED: configure GEMINI_API_KEY on server before running the real agent evaluations.
+Exit code: 2

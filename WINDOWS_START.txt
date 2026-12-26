@@ -1,0 +1,11 @@
+1. Extract ZIP. Open twiggy-genie folder in VS Code.
+2. Open Terminal, PowerShell.
+3. Run:
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+Copy-Item .env.example .env
+4. Open .env and set GEMINI_API_KEY (get at https://aistudio.google.com/apikey).
+5. Run:
+.\.venv\Scripts\python.exe -m uvicorn main:app --host 127.0.0.1 --port 8000
+6. Open http://127.0.0.1:8000 and sign up.
+Frontend already built. See README.md for test and deployment instructions.
