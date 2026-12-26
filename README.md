@@ -31,7 +31,7 @@ The key design principle is **AI interprets; the backend validates and authorize
 - [Backend Health](https://twiggy-genie.onrender.com/api/health)
 
 **Remote MCP Endpoint:**
-https://twiggy-genie.onrender.com/mcp
+https://twiggy-genie-kvak.onrender.com
 
 The application is deployed on Render using Docker.
 Remote MCP initialization and discovery of all eight
