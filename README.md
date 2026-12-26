@@ -24,6 +24,20 @@ The Gemini-powered agent interprets the request, invokes authenticated MCP tools
 
 The key design principle is **AI interprets; the backend validates and authorizes**. Dietary preferences, allergen restrictions, total budget, restaurant availability and order confirmation are enforced by server-side business logic, not left to the language model.
 
+## Live Demo
+
+- [Live Application](https://twiggy-genie.onrender.com)
+- [API Documentation](https://twiggy-genie.onrender.com/docs)
+- [Backend Health](https://twiggy-genie.onrender.com/api/health)
+
+**Remote MCP Endpoint:**
+https://twiggy-genie.onrender.com/mcp
+
+The application is deployed on Render using Docker.
+Remote MCP initialization and discovery of all eight
+mandatory tools have been successfully verified using
+the official Python MCP SDK over Streamable HTTP.
+
 ## Highlights
 
 | Metric | Verified result |
